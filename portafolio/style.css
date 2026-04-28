@@ -1,0 +1,174 @@
+/* Importación de tipografías desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montez&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sacramento&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Sacramento&display=swap');
+
+/* Reset General y Variables (Task 4 Sem 3) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Asegura que el padding no afecte el ancho total */
+}
+
+/* Configuración base del cuerpo del documento */
+
+body {
+    background-color: #F9DBBD;
+    font-family: 'Josefin Sans', sans-serif;
+}
+
+/* Estilos de tipografía para párrafos y títulos */
+
+p {
+        color: #5E262E;
+        } 
+
+h2 {
+    color: #8E2B4B;
+}
+
+/* Estilo para el nombre en el encabezado */
+
+.top-nav {
+    font-family: Sacramento ;
+    color: #F9DBBD;
+    font-size: 48px;
+}
+
+/* Contenedor del encabezado */
+
+header {
+    background-color: #DA627D;
+    width: 100%;
+    padding: 10px 40px ;
+}
+
+/* Layout del Header usando Flexbox (Requisito Task 2) */
+
+.header-style div {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Lista de navegación horizontal con Flexbox */
+
+.navbar ul {
+    display: flex;
+    gap: 30px;
+    list-style-type: none;
+}
+
+/* Estilo y efectos de los enlaces del menú */
+
+.navbar a {
+    text-decoration: none;
+    color: #F9DBBD;
+    font-weight: 500;
+    font-size: 25px;
+    transition: 0.3s;
+}
+
+/* Cambio de color al pasar el mouse (Efecto Hover) */
+
+.navbar a:hover {
+    color: #A53860;
+}
+
+.only-name {
+    font-family: Montez;
+    font-size: 25px;
+}
+
+ul {
+    list-style-type: none;
+}
+
+/* Configuración de secciones del portafolio (Modelo de caja) */
+
+section {
+    min-height: 60vh; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    padding: 100px 15%;   
+}
+
+/* Línea divisoria decorativa entre secciones */
+
+section:not(:last-child) {
+    border-bottom: 1px solid #FFA5AB; 
+}
+
+/* Estilos para el formulario de contacto */
+
+form {
+    display: flex;
+    flex-direction: column; 
+    max-width: 400px;      
+    margin-top: 20px;
+}
+
+label {
+    color: #8E2B4B; 
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+/* Inputs minimalistas con solo borde inferior */
+
+input[type="text"], 
+input[type="email"] {
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid #DA627D; 
+    padding: 10px 5px;
+    margin-bottom: 25px;
+    font-family: 'Josefin Sans', sans-serif;
+    color: #5E262E; 
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+/* Cambio de color del borde al seleccionar el campo */
+
+input[type="text"]:focus, 
+input[type="email"]:focus {
+    border-bottom-color: #A53860; 
+}
+/* Estilo del botón de envío */
+
+input[type="submit"] {
+    background-color: #DA627D;
+    color: #F9DBBD;
+    border: none;
+    padding: 12px;
+    font-family: 'Josefin Sans', sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+input[type="submit"]:hover {
+    background-color: #A53860; 
+}
+
+/* Configuración del pie de página */
+
+footer {
+    background-color: #DA627D; 
+    padding: 30px 0;
+    width: 100%;
+    margin-top: 50px; 
+}
+
+.footer-text {
+    color: #F9DBBD ;
+    font-family: 'Josefin Sans', sans-serif;
+    margin: 0;
+}
+

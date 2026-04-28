@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacquard+24&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Jacquard+24&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Syne+Mono&display=swap');
+
+
+
+body {
+    background-color: #1F1E24; 
+    color: #c5c4c4;           
+    font-family: 'Georgia', serif; 
+    margin: 0;
+    padding: 20px;
+}
+
+h2 {
+
+    font-family: "Jacquard 24", system-ui;
+    font-weight: 400;
+    font-size: 80px;   
+    text-align: center;
+}
+
+h1 {
+    font-family: DM Serif Text;
+    font-weight: 400;
+    font-size: 40px;
+}
+
+h3 {
+    font-family: DM Serif Text;
+}
+
+nav {
+    font-size: 27px;
+}
+
+p {
+    font-family: Syne Mono;
+    font-size: 20px;  
+}
+
+.highlighted {
+    text-align: center;
+}
+
+.info {
+    flex: 1; 
+}
+
+.top-nav {
+    font-family: "Jacquard 24";
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2% 40px;
+    background-color: #2d2c33;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.hero-image {
+
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+        url('https://static.wixstatic.com/media/eb6f96_8d0cd12f2aa64574917c1eed337b600b~mv2.jpg/v1/fill/w_980,h_583,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/eb6f96_8d0cd12f2aa64574917c1eed337b600b~mv2.jpg'); 
+    
+
+    height: 400px; 
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+
+.hero-text h2 {
+    font-family: "Jacquard 24", system-ui;
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+
+.images {
+    flex: 1;            
+    max-width: 59%;     
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.main-img {
+    width: 100%;
+    height: 350px;      
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.grid-abajo {
+    display: flex;
+    gap: 15px;
+}
+
+.grid-abajo img {
+    width: 50%;
+    height: 180px;      
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+#history, #gallery {
+    display: flex;
+    align-items: center; 
+    gap: 40px;
+    margin: 59px auto;
+}
+
+.concepts-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px; 
+    margin-top: 40px;
+    padding: 20px;
+}
+
+
+.concept-card {
+    background-color: #2D2C33; 
+    padding: 25px;
+    border-radius: 40px;       
+    text-align: center;
+    border: 1px solid #3d3c45;
+    transition: 0.3s;
+}
+
+.concept-card:hover {
+    background-color: #3d3c45;
+    transform: scale(1.05); 
+}
+
+
+.concept-card .icon {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.concept-card h3 {
+    font-family: "Jacquard 24", system-ui;
+    font-size: 25px;
+    color: #c5c4c4;
+    margin-bottom: 10px;
+}
+
+.concept-card p {
+    font-family: "Syne Mono", monospace;
+    font-size: 18px;
+    line-height: 1.4;
+    color: #c5c4c4;
+}
+
+
+span {
+    font-size: 24px;
+}

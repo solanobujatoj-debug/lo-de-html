@@ -1,0 +1,73 @@
+<!-- Estructura principal del Portafolio Personal -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">    
+    <title>Portfolio JS</title>
+    <!-- Vinculación de estilos externos -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="">
+
+</head>
+<body>
+
+        <!-- Header con Flexbox (Task 2 Sem 2) -->
+<header class="header-style">
+        <div >
+            <span class="top-nav"> Jorge Solano </span>
+                <nav class="navbar">
+                <ul>
+                    <li><a href="about">About me</a></li> 
+                    <li><a href="projects">Projects</a></li>
+                    <li><a href="contact">Contact</a></li> 
+                </ul>
+            </nav>    
+        </div>
+</header>
+
+    <!-- Contenido Principal con IDs para navegación interna -->
+
+<section id="about">
+    <h2> 👤 About me</h2>
+    <p>Hi, I'm Jorge a coder constantly learning at Riwi. For me, programming isn't just about writing lines of code; it's the art of bringing ideas to life from scratch. I'm passionate about witnessing a blank screen transform into a tangible solution, appreciating every step of the creative process. Outside of the development environment, my interests lie with the human element: mental well-being, the beauty of detail, and the social impact of what we build. I believe technology only has meaning when it's connected to our feelings. </p>
+</section>
+
+
+        <!-- Grid Layout para Proyectos (Task 3 Sem 2) -->
+
+<section id="projects">
+    <h2> 💻 Projects</h2>
+    <ul>
+        <li><a href="pets.html" class="project-link"> View Project: Pets 🐾</a></li>
+    </ul>
+</section>
+
+        <!-- Formulario de Contacto (Sem 1) -->
+
+<section id="contact">
+    <h2> 📩 Contact</h2>
+    <p>solanobujato@gmail.com to contact me </p>
+    
+    <form action="/submit" method="post">
+    
+    <label for="name">Contact:</label>
+    <input type="text" id="name" name="name" placeholder="enter your name"><br><br>
+    
+    <label for="name">Email:</label>
+    <input type="email" id="contact-email" name="email" placeholder="enter your email"><br><br>
+
+    <input type="submit" value="submit">
+    </form>
+</section>
+
+</body>
+
+<footer>
+    <p class="footer-text"> © 2026 Jorge Solano - Made with love and code </p>
+</footer>
+
+    <!-- Script de interactividad (Task 5 Sem 3) -->
+<script src="script.js"></script>
+
+</html>
